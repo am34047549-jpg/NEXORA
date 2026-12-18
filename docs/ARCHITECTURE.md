@@ -183,3 +183,36 @@ Security requirements:
 - Blocking and reporting.
 - Account deletion procedures.
 
+End-to-end encryption is not assumed to exist in the initial architecture. It requires separate engineering, implementation and verification.
+
+## 12. Scalability
+
+The architecture should support future expansion into:
+
+- Group conversations.
+- Communities.
+- Voice calls.
+- Video calls.
+- Business accounts.
+- Premium subscriptions.
+- Additional languages.
+
+Generation 2 features must not compromise Generation 1 stability.
+
+## 13. Cost Management
+
+The initial project will prioritize free development resources and low operating costs.
+
+Paid cloud services, SMS charges and server-side functions must be assessed before activation.
+
+No paid service should be activated without project-owner approval.
+
+## 14. Architectural Principle
+
+NEXORA will be developed using modular components, secure data access, documented interfaces and incremental testing.
+
+Every major architectural change must be documented before implementation.
+
+---
+
+**NEXORA — Connect Beyond Boundaries.**
