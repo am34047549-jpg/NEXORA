@@ -92,3 +92,5 @@ Example:
 ---
 
 **NEXORA — Connect Beyond Boundaries.**
+- Created DEPLOYMENT.md.
+- Updated ARCHITECTURE.md with encryption and cost-management clarifications.
